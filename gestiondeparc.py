@@ -26,3 +26,5 @@ class Parc:
         self.listeVoiture.append(voiture)
         print("voiture ajouté au parc")
 
+    def calculer_nbr_dePlaceeLibre(self):
+        return self.capacite - len(self.listeVoiture)
