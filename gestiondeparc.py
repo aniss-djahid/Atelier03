@@ -9,3 +9,9 @@ class Voiture:
         print("marque : ", self.marque)
         print("couleur : ", self.couleur)
 
+class Parc:
+    def __init__(self, id, adresse, capacite):
+        self.id=id
+        self.adresse=adressea
+        self.capacite=capacite
+        self.listeVoiture=[]
